@@ -1,0 +1,6 @@
+{
+  "name": "SawitAI",
+  "description": "Platform analitik data berbasis AI dan IoT untuk efisiensi perkebunan kelapa sawit, pemantauan kondisi lahan real-time, dan manajemen panen optimal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
